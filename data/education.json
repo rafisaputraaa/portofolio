@@ -1,0 +1,16 @@
+[
+    {
+        "university": "SMA NEGERI 1 MEJOBO Kudus",
+		"logo": "images/logo sma.png",
+        "major": "IPA",
+        "year": "2020 - 2023",
+        "description": "Completed senior high school with a strong foundation in mathematics, science, and technology while actively participating in academic and extracurricular activities."
+    },
+    {
+        "university": "Politeknik Negeri Semarang",
+		"logo": "images/polines-logo.png",
+        "major": "Electronic Engenering",
+        "year": "2023 - present",
+        "description": "Studying electrical engineering with a focus on automation, embedded systems, IoT, and robotics through both theoretical learning and practical projects."
+    }
+]

@@ -1,0 +1,24 @@
+{
+    "name": "Pudjarafi Aqil Arvin Saputra",
+    "description": "I am currently studying Applied Electronics Engineering Technology at the Department of Electrical Engineering, Politeknik Negeri Semarang (POLINES). During my studies, I have learned both theoretical concepts and practical skills through laboratory work, technical projects, and teamwork.My academic journey has introduced me to areas such as electronics, embedded systems, microcontrollers, automation, control systems, and the Internet of Things (IoT). I enjoy learning by building and testing projects because it allows me to understand how engineering concepts are applied in real-world situations.Studying at POLINES has also helped me improve my problem-solving, communication, and teamwork skills.",
+    "profileImage": "images/Foto Pudjarafi.png",
+    "email": "pudjarafi.43423317@mhs.polines.ac.id",
+    "phone": "+62 81226797855",
+    "socialMedia": [
+        
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/cv.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+        {"name": "MsWord", "icon": "fas fa-file-word", "level": 70},
+        {"name": "MsExcel", "icon": "fas fa-file-excel", "level": 50},
+        {"name": "Internet of Things", "icon": "fas fa-wifi", "level": 60},
+        {"name": "Hardware Design", "icon": "fas fa-desktop", "level": 70},
+        {"name": "Programmable Logic Controller.", "icon": "fab fa-microchip", "level": 60},
+	{"name": "Project Management", "icon": "fas fa-list-check", "level": 70}
+	
+    ]
+}

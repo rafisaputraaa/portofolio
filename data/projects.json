@@ -1,0 +1,18 @@
+[
+    {
+        "title": "Project Car Remote Controller",
+        "year": "2023",
+        "role": "Mekanik Engineer",
+        "description": "this project build a car remote controller use arduino and bluettoth.",
+        "image": "images/Projek rc.png",
+        "link": "https://example.com/solar-water"
+    },
+    {
+        "title": "Project Water Level",
+        "year": "2025",
+        "role": "Mechanic Engineer",
+        "description": "This Project build a water level use controller PID.",
+        "image": "images/foto projek water.png",
+        "link": "https://example.com/assembly-optimization"
+    }
+]
